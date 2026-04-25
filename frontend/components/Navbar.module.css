@@ -1,0 +1,66 @@
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 16px 0;
+  transition: all 0.3s ease;
+}
+.scrolled {
+  background: rgba(2, 8, 24, 0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+  padding: 12px 0;
+}
+.container {
+  max-width: 1200px; margin: 0 auto; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
+}
+.logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px; font-weight: 700;
+  color: white; text-decoration: none;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap;
+}
+.logoIcon { font-size: 22px; }
+.logoAccent { color: #00d4ff; }
+.logoAi { color: #7c3aed; font-size: 16px; }
+.links {
+  display: flex; align-items: center; gap: 4px; flex: 1;
+  justify-content: center;
+}
+.link {
+  padding: 8px 16px;
+  color: #94a3b8; text-decoration: none;
+  border-radius: 8px; font-size: 14px; font-weight: 500;
+  transition: all 0.2s;
+}
+.link:hover { color: white; background: rgba(0,212,255,0.08); }
+.actions { display: flex; align-items: center; gap: 10px; }
+.logoutBtn {
+  padding: 8px 18px; font-size: 14px; cursor: pointer;
+  background: transparent; border: 1px solid rgba(239,68,68,0.4);
+  color: #ef4444; border-radius: 8px; transition: all 0.2s;
+  font-family: inherit;
+}
+.logoutBtn:hover { background: rgba(239,68,68,0.1); }
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; cursor: pointer; padding: 4px;
+}
+.hamburger span { display: block; width: 22px; height: 2px; background: #94a3b8; border-radius: 1px; }
+.mobileMenu {
+  display: flex; flex-direction: column;
+  padding: 12px 24px 20px;
+  background: rgba(2, 8, 24, 0.96);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0,212,255,0.1);
+}
+.mobileLink {
+  padding: 12px 0; color: #94a3b8; text-decoration: none;
+  border-bottom: 1px solid rgba(0,212,255,0.06);
+  font-size: 15px;
+}
+.mobileLink:hover { color: #00d4ff; }
+@media (max-width: 768px) {
+  .links, .actions { display: none; }
+  .hamburger { display: flex; }
+}

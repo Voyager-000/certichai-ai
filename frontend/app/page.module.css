@@ -1,0 +1,123 @@
+.main { position: relative; min-height: 100vh; }
+
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 120px 24px 80px;
+  position: relative; z-index: 1;
+}
+.heroContent { max-width: 860px; text-align: center; }
+.heroBadge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 16px;
+  background: rgba(0,212,255,0.08);
+  border: 1px solid rgba(0,212,255,0.2);
+  border-radius: 100px;
+  font-size: 13px; color: #00d4ff;
+  margin-bottom: 28px;
+  animation: fadeInUp 0.6s ease;
+}
+.heroTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(40px, 7vw, 80px);
+  font-weight: 900; line-height: 1.1;
+  margin-bottom: 24px;
+  animation: fadeInUp 0.6s 0.1s both ease;
+}
+.heroSubtitle {
+  font-size: clamp(16px, 2vw, 20px);
+  color: #94a3b8; line-height: 1.7;
+  margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;
+  animation: fadeInUp 0.6s 0.2s both ease;
+}
+.searchWrapper { animation: fadeInUp 0.6s 0.3s both ease; }
+.searchBar {
+  display: flex; align-items: center;
+  background: rgba(10,20,50,0.9);
+  border: 1px solid rgba(0,212,255,0.25);
+  border-radius: 16px;
+  padding: 6px 6px 6px 20px;
+  gap: 12px; max-width: 700px; margin: 0 auto;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 40px rgba(0,212,255,0.08), 0 20px 60px rgba(0,0,0,0.4);
+  transition: all 0.3s;
+}
+.searchBar:focus-within {
+  border-color: rgba(0,212,255,0.6);
+  box-shadow: 0 0 40px rgba(0,212,255,0.2), 0 20px 60px rgba(0,0,0,0.4);
+}
+.searchIcon { font-size: 20px; flex-shrink: 0; }
+.searchInput {
+  flex: 1; background: none; border: none; outline: none;
+  color: white; font-size: 16px; font-family: inherit;
+  padding: 10px 0;
+}
+.searchInput::placeholder { color: #475569; }
+.searchBtn {
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #0f4c81, #00d4ff);
+  color: white; border: none; border-radius: 12px;
+  font-size: 15px; font-weight: 600; cursor: pointer;
+  font-family: inherit; transition: all 0.3s;
+  white-space: nowrap;
+  display: flex; align-items: center; justify-content: center; min-width: 100px;
+}
+.searchBtn:hover:not(:disabled) { box-shadow: 0 0 20px rgba(0,212,255,0.4); }
+.searchBtn:disabled { opacity: 0.7; cursor: not-allowed; }
+.searchHint { margin-top: 12px; color: #475569; font-size: 13px; }
+.hintBtn {
+  background: none; border: none; color: #00d4ff; cursor: pointer;
+  font-size: 13px; text-decoration: underline; margin: 0 4px; font-family: inherit;
+}
+.resultsSection { margin-top: 40px; text-align: left; max-width: 700px; margin-left: auto; margin-right: auto; animation: fadeInUp 0.4s ease; }
+.resultsTitle { font-size: 16px; color: #94a3b8; margin-bottom: 16px; text-align: center; }
+.resultsList { display: flex; flex-direction: column; gap: 16px; }
+.resultCard { padding: 20px; }
+.resultHeader { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.resultName { font-size: 20px; font-weight: 700; color: white; margin-bottom: 4px; }
+.resultEnroll { font-size: 13px; color: #475569; }
+.resultBadges { display: flex; gap: 8px; flex-wrap: wrap; }
+.resultDetails { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
+.resultDetail { display: flex; flex-direction: column; gap: 2px; }
+.detailLabel { font-size: 11px; color: #475569; text-transform: uppercase; letter-spacing: 0.8px; }
+.detailValue { font-size: 14px; color: #e2e8f0; font-weight: 500; }
+.resultFooter { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 16px; border-top: 1px solid rgba(0,212,255,0.08); }
+.txHash { font-size: 12px; color: #475569; font-family: monospace; }
+.noResults { text-align: center; padding: 40px 20px; background: rgba(10,20,50,0.6); border: 1px solid rgba(239,68,68,0.2); border-radius: 16px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.noResults h3 { font-size: 20px; color: white; }
+.noResults p { color: #94a3b8; font-size: 14px; }
+.errorBox { padding: 16px 20px; background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.3); border-radius: 12px; color: #ef4444; text-align: center; }
+.ctaButtons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 40px; animation: fadeInUp 0.6s 0.4s both ease; }
+.statsSection { padding: 60px 0; position: relative; z-index: 1; }
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.statCard { padding: 28px 20px; text-align: center; }
+.statIcon { font-size: 32px; margin-bottom: 12px; }
+.statValue { font-family: 'Orbitron', sans-serif; font-size: 28px; font-weight: 700; color: #00d4ff; margin-bottom: 6px; }
+.statLabel { font-size: 13px; color: #94a3b8; }
+.featureCard { padding: 28px; }
+.featureIcon { font-size: 36px; margin-bottom: 16px; }
+.featureTitle { font-size: 18px; font-weight: 700; margin-bottom: 10px; color: white; }
+.featureDesc { font-size: 14px; color: #94a3b8; line-height: 1.6; }
+.howSteps { display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.howStep { flex: 1; min-width: 200px; max-width: 250px; text-align: center; padding: 24px 16px; position: relative; }
+.stepNumber { font-family: 'Orbitron', sans-serif; font-size: 13px; color: rgba(0,212,255,0.5); margin-bottom: 12px; letter-spacing: 2px; }
+.stepIcon { font-size: 44px; margin-bottom: 16px; }
+.stepTitle { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.stepDesc { font-size: 13px; color: #94a3b8; line-height: 1.6; }
+.stepArrow { position: absolute; right: -24px; top: 50px; font-size: 24px; color: rgba(0,212,255,0.3); }
+.ctaBanner { padding: 100px 0; position: relative; z-index: 1; background: linear-gradient(135deg, rgba(15,76,129,0.15), rgba(0,212,255,0.05)); border-top: 1px solid rgba(0,212,255,0.1); border-bottom: 1px solid rgba(0,212,255,0.1); }
+.footer { padding: 48px 0 32px; position: relative; z-index: 1; border-top: 1px solid rgba(0,212,255,0.08); }
+.footerContent { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; margin-bottom: 32px; flex-wrap: wrap; }
+.footerBrand p { color: #475569; font-size: 14px; margin-top: 8px; max-width: 260px; }
+.footerLogo { font-family: 'Orbitron', sans-serif; font-size: 18px; font-weight: 700; color: white; }
+.footerLinks { display: flex; flex-direction: column; gap: 12px; }
+.footerLinks a { color: #94a3b8; text-decoration: none; font-size: 14px; transition: color 0.2s; }
+.footerLinks a:hover { color: #00d4ff; }
+.footerBottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 24px; border-top: 1px solid rgba(0,212,255,0.06); }
+.footerBottom p { color: #475569; font-size: 13px; }
+.footerBadges { display: flex; gap: 8px; }
+@media (max-width: 768px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .resultDetails { grid-template-columns: 1fr; }
+  .stepArrow { display: none; }
+}

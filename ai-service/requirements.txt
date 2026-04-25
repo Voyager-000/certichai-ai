@@ -1,0 +1,10 @@
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+httpx>=0.25.2
+Pillow>=10.0.0
+
+# Optional: Real AI dependencies (uncomment for real OCR)
+# easyocr>=1.7.0
+# opencv-python-headless>=4.8.0
+# numpy>=1.26.0

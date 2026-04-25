@@ -1,0 +1,16 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.container { flex: 1; display: flex; align-items: center; justify-content: center; padding: 100px 24px 60px; }
+.authCard { padding: 44px; max-width: 440px; width: 100%; }
+.authHeader { text-align: center; margin-bottom: 28px; }
+.authLogo { font-size: 48px; margin-bottom: 16px; }
+.authTitle { font-family: 'Orbitron', sans-serif; font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.authSubtitle { color: #94a3b8; font-size: 15px; }
+.demoNote { background: rgba(0,212,255,0.06); border: 1px solid rgba(0,212,255,0.15); border-radius: 10px; padding: 12px 16px; font-size: 13px; color: #94a3b8; margin-bottom: 24px; }
+.demoNote strong { color: #00d4ff; }
+.form { display: flex; flex-direction: column; gap: 20px; }
+.field { display: flex; flex-direction: column; gap: 8px; }
+.field label { font-size: 13px; color: #94a3b8; font-weight: 500; }
+.error { padding: 12px 16px; background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.3); border-radius: 10px; color: #ef4444; font-size: 14px; }
+.authSwitch { text-align: center; margin-top: 20px; font-size: 14px; color: #94a3b8; }
+.authSwitch a { color: #00d4ff; text-decoration: none; }
+.authSwitch a:hover { text-decoration: underline; }

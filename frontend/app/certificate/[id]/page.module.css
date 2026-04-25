@@ -1,0 +1,61 @@
+.page { min-height: 100vh; }
+.container { max-width: 1100px; margin: 0 auto; padding: 100px 24px 80px; }
+.loadingCenter, .errorCenter { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 20px; text-align: center; padding: 24px; }
+.errorCenter h2 { font-size: 28px; font-weight: 700; }
+.errorCenter p { color: #94a3b8; }
+.statusBanner { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: 16px; margin-bottom: 32px; flex-wrap: wrap; }
+.bannerVerified { background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.25); }
+.bannerRevoked { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25); }
+.statusIcon { font-size: 40px; flex-shrink: 0; }
+.statusTitle { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.statusSubtitle { font-size: 14px; color: #94a3b8; }
+.statusBadges { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+.layout { display: grid; grid-template-columns: 1fr 380px; gap: 28px; align-items: flex-start; }
+/* Certificate visual card */
+.certCard {
+  padding: 48px;
+  background: linear-gradient(135deg, rgba(5,10,20,0.98), rgba(10,28,60,0.98));
+  border-color: rgba(0,212,255,0.2) !important;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.certCard::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(0,212,255,0.06), transparent 70%);
+  pointer-events: none;
+}
+.certHeader { margin-bottom: 32px; }
+.certInstitution { font-size: 13px; color: #00d4ff; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 8px; }
+.certTitle { font-family: 'Orbitron', sans-serif; font-size: 28px; font-weight: 700; color: white; margin-bottom: 16px; }
+.certDivider { width: 200px; height: 1px; background: linear-gradient(to right, transparent, #00d4ff, transparent); margin: 0 auto; }
+.certBody { margin-bottom: 32px; }
+.certPresented { font-size: 15px; color: #94a3b8; font-style: italic; margin-bottom: 12px; }
+.certName { font-family: 'Orbitron', sans-serif; font-size: clamp(24px, 4vw, 40px); font-weight: 700; background: linear-gradient(135deg, #fff, #00d4ff, #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px; }
+.certEnroll { font-size: 13px; color: #475569; letter-spacing: 2px; margin-bottom: 20px; }
+.certCompleted { font-size: 15px; color: #94a3b8; font-style: italic; margin-bottom: 12px; }
+.certCourse { font-family: 'Orbitron', sans-serif; font-size: clamp(16px, 2.5vw, 22px); font-weight: 600; color: white; margin-bottom: 12px; }
+.certGrade { display: inline-block; padding: 6px 24px; border: 1px solid #00d4ff; border-radius: 100px; color: #00d4ff; font-weight: 600; font-size: 15px; margin-bottom: 12px; }
+.certDate { font-size: 14px; color: #94a3b8; font-style: italic; }
+.certFooter { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(0,212,255,0.1); }
+.certIdLabel { font-size: 10px; color: #475569; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+.certIdVal { font-size: 13px; color: #00d4ff; font-family: monospace; }
+.qrPlaceholder { width: 80px; height: 80px; border: 1px solid rgba(0,212,255,0.3); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #475569; font-size: 13px; }
+.certBlockchain { margin-top: 24px; font-size: 9px; color: rgba(0,212,255,0.4); letter-spacing: 3px; text-transform: uppercase; }
+/* Info panel */
+.infoPanel { display: flex; flex-direction: column; gap: 16px; }
+.proofCard, .shareCard { padding: 22px; }
+.cardTitle { font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+.proofRows { display: flex; flex-direction: column; gap: 10px; }
+.proofRow { display: flex; flex-direction: column; gap: 2px; padding-bottom: 10px; border-bottom: 1px solid rgba(0,212,255,0.06); }
+.proofLabel { font-size: 10px; color: #475569; text-transform: uppercase; letter-spacing: 0.8px; }
+.proofVal { font-size: 13px; color: #e2e8f0; font-weight: 500; word-break: break-all; }
+.shareUrl { display: flex; align-items: center; gap: 8px; background: rgba(0,0,0,0.4); border: 1px solid rgba(0,212,255,0.1); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; font-size: 12px; color: #94a3b8; font-family: monospace; }
+.copyBtn { flex-shrink: 0; padding: 4px 10px; background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.25); color: #00d4ff; border-radius: 6px; font-size: 11px; cursor: pointer; font-family: inherit; }
+.shareButtons { display: flex; gap: 8px; flex-wrap: wrap; }
+.shareBtn { flex: 1; min-width: 80px; padding: 10px 8px; border-radius: 8px; text-decoration: none; font-size: 12px; font-weight: 600; text-align: center; transition: all 0.2s; border: 1px solid transparent; }
+.linkedin { background: rgba(10,102,194,0.15); border-color: rgba(10,102,194,0.3); color: #60a5fa; }
+.whatsapp { background: rgba(37,211,102,0.15); border-color: rgba(37,211,102,0.3); color: #4ade80; }
+.twitter { background: rgba(29,161,242,0.15); border-color: rgba(29,161,242,0.3); color: #60a5fa; }
+.shareBtn:hover { transform: translateY(-2px); }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .statusBadges { margin-left: 0; } }
